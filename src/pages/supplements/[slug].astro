@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../data/supplements.json';
+import { buildAffiliateUrl } from '../../utils/affiliate.js';
+
+export function getStaticPaths() {
+  return data.ingredients.map(ing => ({
+    params: { slug: ing.slug },
+    props: { ingredient: ing }
+  }));
+}
+
+const { ingredient } = Astro.props;
+const ranked = [...ingredient.products].sort(
+  (a, b) => (a.priceUS / a.totalUnits) - (b.priceUS / b.totalUnits)
+);
+---
+<BaseLayout title={`${ingredient.name} Price Comparison (Per ${ingredient.unitLabel}) — PureGramPrice`}>
+  <div style="margin-bottom: 18px;">
+    <a href="/" style="font-size: 0.88rem; color: var(--muted);">&larr; Back to All Supplements</a>
+    <h1 style="margin: 6px 0 6px; font-size: 1.75rem;">{ingredient.name} — Cost per {ingredient.unitLabel}</h1>
+    <p style="margin: 0; color: var(--muted);">{ingredient.description}</p>
+  </div>
+
+  <div style="margin-bottom: 14px; display: flex; gap: 8px; flex-wrap: wrap;">
+    <label style="font-size: 0.88rem; color: var(--muted); display: flex; align-items: center; gap: 6px;">
+      Filter form:
+      <select id="form-filter" style="padding: 5px 8px; border-radius: 6px; border: 1px solid var(--border);">
+        <option value="ALL">All Forms</option>
+        <option value="Softgel">Softgel</option>
+        <option value="Capsule">Capsule</option>
+        <option value="Tablet">Tablet</option>
+        <option value="Powder">Powder</option>
+      </select>
+    </label>
+  </div>
+
+  <div style="overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 10px;">
+    <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem;">
+      <thead>
+        <tr style="border-bottom: 1px solid var(--border); background: var(--badge-bg);">
+          <th style="padding: 12px;">Rank</th>
+          <th style="padding: 12px;">Product</th>
+          <th style="padding: 12px;">Active / Serving</th>
+          <th style="padding: 12px;">Servings</th>
+          <th style="padding: 12px;">Total Price</th>
+          <th style="padding: 12px;">Cost / {ingredient.unitLabel}</th>
+          <th style="padding: 12px;">Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ranked.map((p, idx) => {
+          const unitUS = (p.priceUS / p.totalUnits).toFixed(3);
+          const unitCA = (p.priceCA / p.totalUnits).toFixed(3);
+          return (
+            <tr data-form={p.form} style="border-bottom: 1px solid var(--border);">
+              <td style="padding: 12px; font-weight: 700;">#{idx + 1}</td>
+              <td style="padding: 12px;">
+                <div style="font-weight: 700;">{p.brand}</div>
+                <div>{p.title}</div>
+                <span style="display: inline-block; margin-top: 4px; font-size: 0.78rem; padding: 2px 6px; background: var(--badge-bg); border-radius: 4px;">
+                  {p.form} &middot; {p.subType}
+                </span>
+              </td>
+              <td style="padding: 12px;">{p.dosePerServing}</td>
+              <td style="padding: 12px;">{p.servings}</td>
+              <td
+                style="padding: 12px;"
+                data-us-text={`$${p.priceUS.toFixed(2)}`}
+                data-ca-text={`CA$${p.priceCA.toFixed(2)}`}
+              >${p.priceUS.toFixed(2)}</td>
+              <td
+                style="padding: 12px; font-weight: 800; color: var(--accent);"
+                data-us-text={`$${unitUS}`}
+                data-ca-text={`CA$${unitCA}`}
+              >${unitUS}</td>
+              <td style="padding: 12px;">
+                <a
+                  href={buildAffiliateUrl(p.urlUS)}
+                  data-us-href={buildAffiliateUrl(p.urlUS)}
+                  data-ca-href={buildAffiliateUrl(p.urlCA)}
+                  target="_blank"
+                  rel="nofollow sponsored noopener"
+                  style="display: inline-block; padding: 7px 12px; background: var(--accent); color: #fff; border-radius: 6px; font-weight: 600; white-space: nowrap;"
+                >
+                  Buy on iHerb
+                </a>
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    const filter = document.getElementById('form-filter');
+    filter?.addEventListener('change', (e) => {
+      const val = e.target.value;
+      document.querySelectorAll('tbody tr').forEach(row => {
+        row.style.display = (val === 'ALL' || row.dataset.form === val) ? '' : 'none';
+      });
+    });
+  </script>
+</BaseLayout>

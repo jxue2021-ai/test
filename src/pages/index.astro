@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import data from '../data/supplements.json';
+import { buildAffiliateUrl } from '../utils/affiliate.js';
+
+const enriched = data.ingredients.map(ing => {
+  const rankedUS = [...ing.products].sort((a, b) => (a.priceUS / a.totalUnits) - (b.priceUS / b.totalUnits));
+  const best = rankedUS[0];
+  const unitUS = (best.priceUS / best.totalUnits).toFixed(3);
+  const unitCA = (best.priceCA / best.totalUnits).toFixed(3);
+  return { ...ing, best, unitUS, unitCA };
+});
+---
+<BaseLayout title="PureGramPrice — Supplement Price Comparison by Active Ingredient">
+  <section style="margin-bottom: 24px;">
+    <h1 style="margin: 0 0 8px; font-size: 1.85rem;">Supplement Price Comparison by Active Ingredient</h1>
+    <p style="margin: 0; color: var(--muted);">
+      Ranked strictly by lowest cost per standardized active dose (e.g., per 1,000 IU Vitamin D or 100mg EPA+DHA). Updated {data.lastUpdated}.
+    </p>
+  </section>
+
+  <section style="display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px;">
+    {enriched.map(item => (
+      <article style="background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between;">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px;">
+            <span style="font-size: 0.78rem; font-weight: 600; color: var(--muted); text-transform: uppercase;">{item.category}</span>
+            <span style="font-size: 0.82rem; color: var(--muted);">{item.products.length} products</span>
+          </div>
+          <h2 style="margin: 0 0 6px; font-size: 1.25rem;">
+            <a href={`/supplements/${item.slug}`} style="text-decoration: underline; text-decoration-color: var(--border);">{item.name}</a>
+          </h2>
+          <div style="font-size: 0.95rem; margin-bottom: 12px;">
+            Best value: <strong
+              style="color: var(--accent); font-size: 1.05rem;"
+              data-us-text={`$${item.unitUS} / ${item.unitLabel}`}
+              data-ca-text={`CA$${item.unitCA} / ${item.unitLabel}`}
+            >${item.unitUS} / {item.unitLabel}</strong>
+          </div>
+          <p style="margin: 0 0 14px; font-size: 0.88rem; color: var(--muted);">
+            #1 Pick: <strong>{item.best.brand}</strong> — {item.best.title}
+          </p>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <a
+            href={`/supplements/${item.slug}`}
+            style="flex: 1; text-align: center; padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.88rem; font-weight: 600;"
+          >
+            Compare All &rarr;
+          </a>
+          <a
+            href={buildAffiliateUrl(item.best.urlUS)}
+            data-us-href={buildAffiliateUrl(item.best.urlUS)}
+            data-ca-href={buildAffiliateUrl(item.best.urlCA)}
+            target="_blank"
+            rel="nofollow sponsored noopener"
+            style="padding: 8px 12px; background: var(--accent); color: #fff; border-radius: 6px; font-size: 0.88rem; font-weight: 600;"
+          >
+            iHerb
+          </a>
+        </div>
+      </article>
+    ))}
+  </section>
+</BaseLayout>

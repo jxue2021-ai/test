@@ -1,0 +1,280 @@
+{
+  "lastUpdated": "2026-12-29",
+  "ingredients": [
+    {
+      "slug": "vitamin-d",
+      "name": "Vitamin D",
+      "category": "Vitamins",
+      "unitLabel": "1,000 IU",
+      "description": "Ranked by lowest cost per 1,000 IU of active Vitamin D (Cholecalciferol D3 / Ergocalciferol D2), converted from mcg where needed (1 mcg = 40 IU).",
+      "products": [
+        {
+          "brand": "Futurebiotics",
+          "title": "Vitamin D3, 250 mcg (10,000 IU), 360 Softgels",
+          "form": "Softgel",
+          "subType": "D3",
+          "dosePerServing": "10,000 IU",
+          "servings": 360,
+          "totalUnits": 3600,
+          "priceUS": 14.99,
+          "priceCA": 20.49,
+          "urlUS": "https://www.iherb.com/pr/futurebiotics-vitamin-d3-250-mcg-10-000-iu-360-softgels/109030",
+          "urlCA": "https://ca.iherb.com/pr/futurebiotics-vitamin-d3-250-mcg-10-000-iu-360-softgels/109030"
+        },
+        {
+          "brand": "NOW Foods",
+          "title": "High Potency Vitamin D-3, 125 mcg (5,000 IU), 240 Softgels",
+          "form": "Softgel",
+          "subType": "D3",
+          "dosePerServing": "5,000 IU",
+          "servings": 240,
+          "totalUnits": 1200,
+          "priceUS": 9.85,
+          "priceCA": 13.45,
+          "urlUS": "https://www.iherb.com/pr/now-foods-high-potency-vitamin-d-3-125-mcg-5-000-iu-240-softgels/22335",
+          "urlCA": "https://ca.iherb.com/pr/now-foods-high-potency-vitamin-d-3-125-mcg-5-000-iu-240-softgels/22335"
+        },
+        {
+          "brand": "California Gold Nutrition",
+          "title": "Vitamin D3, 125 mcg (5,000 IU), 360 Fish Gelatin Softgels",
+          "form": "Softgel",
+          "subType": "D3",
+          "dosePerServing": "5,000 IU",
+          "servings": 360,
+          "totalUnits": 1800,
+          "priceUS": 15.00,
+          "priceCA": 20.50,
+          "urlUS": "https://www.iherb.com/pr/california-gold-nutrition-vitamin-d3-125-mcg-5-000-iu-360-fish-gelatin-softgels/70317",
+          "urlCA": "https://ca.iherb.com/pr/california-gold-nutrition-vitamin-d3-125-mcg-5-000-iu-360-fish-gelatin-softgels/70317"
+        },
+        {
+          "brand": "Doctor's Best",
+          "title": "Vitamin D3, 125 mcg (5,000 IU), 360 Softgels",
+          "form": "Softgel",
+          "subType": "D3",
+          "dosePerServing": "5,000 IU",
+          "servings": 360,
+          "totalUnits": 1800,
+          "priceUS": 16.40,
+          "priceCA": 22.40,
+          "urlUS": "https://www.iherb.com/pr/doctor-s-best-vitamin-d3-125-mcg-5-000-iu-360-softgels/36580",
+          "urlCA": "https://ca.iherb.com/pr/doctor-s-best-vitamin-d3-125-mcg-5-000-iu-360-softgels/36580"
+        }
+      ]
+    },
+    {
+      "slug": "omega-3",
+      "name": "Omega-3 (EPA + DHA)",
+      "category": "Fats & Coenzymes",
+      "unitLabel": "100mg EPA+DHA",
+      "description": "Ranked by lowest cost per 100mg of combined active EPA + DHA fatty acids (excluding carrier fish oil weight).",
+      "products": [
+        {
+          "brand": "NOW Foods",
+          "title": "Ultra Omega-3, 500 EPA / 250 DHA, 180 Softgels",
+          "form": "Softgel",
+          "subType": "Fish Oil",
+          "dosePerServing": "750mg EPA+DHA",
+          "servings": 180,
+          "totalUnits": 1350,
+          "priceUS": 23.95,
+          "priceCA": 32.75,
+          "urlUS": "https://www.iherb.com/pr/now-foods-ultra-omega-3-500-epa-250-dha-180-softgels/8341",
+          "urlCA": "https://ca.iherb.com/pr/now-foods-ultra-omega-3-500-epa-250-dha-180-softgels/8341"
+        },
+        {
+          "brand": "Sports Research",
+          "title": "Omega-3 Fish Oil, Triple Strength, 1,250 mg (1,040 mg Omega-3), 180 Softgels",
+          "form": "Softgel",
+          "subType": "Fish Oil",
+          "dosePerServing": "1,040mg EPA+DHA",
+          "servings": 180,
+          "totalUnits": 1872,
+          "priceUS": 42.95,
+          "priceCA": 58.65,
+          "urlUS": "https://www.iherb.com/pr/sports-research-omega-3-fish-oil-triple-strength-1-250-mg-180-softgels/72037",
+          "urlCA": "https://ca.iherb.com/pr/sports-research-omega-3-fish-oil-triple-strength-1-250-mg-180-softgels/72037"
+        },
+        {
+          "brand": "California Gold Nutrition",
+          "title": "Omega 800 Ultra-Concentrated Omega-3 Fish Oil, 90 Fish Gelatin Softgels",
+          "form": "Softgel",
+          "subType": "Fish Oil",
+          "dosePerServing": "800mg EPA+DHA",
+          "servings": 90,
+          "totalUnits": 720,
+          "priceUS": 19.00,
+          "priceCA": 25.95,
+          "urlUS": "https://www.iherb.com/pr/california-gold-nutrition-omega-800-ultra-concentrated-omega-3-fish-oil-90-fish-gelatin-softgels/85180",
+          "urlCA": "https://ca.iherb.com/pr/california-gold-nutrition-omega-800-ultra-concentrated-omega-3-fish-oil-90-fish-gelatin-softgels/85180"
+        }
+      ]
+    },
+    {
+      "slug": "magnesium",
+      "name": "Magnesium",
+      "category": "Minerals",
+      "unitLabel": "100mg Elemental",
+      "description": "Ranked by lowest cost per 100mg of elemental magnesium (not gross chelate or compound weight).",
+      "products": [
+        {
+          "brand": "NOW Foods",
+          "title": "Magnesium Citrate Pure Powder, 8 oz (227 g)",
+          "form": "Powder",
+          "subType": "Citrate",
+          "dosePerServing": "435mg Elemental",
+          "servings": 76,
+          "totalUnits": 330.6,
+          "priceUS": 10.65,
+          "priceCA": 14.55,
+          "urlUS": "https://www.iherb.com/pr/now-foods-magnesium-citrate-pure-powder-8-oz-227-g/1101",
+          "urlCA": "https://ca.iherb.com/pr/now-foods-magnesium-citrate-pure-powder-8-oz-227-g/1101"
+        },
+        {
+          "brand": "Doctor's Best",
+          "title": "High Absorption Magnesium, 100% Chelated, 240 Tablets (100mg per tablet)",
+          "form": "Tablet",
+          "subType": "Glycinate/Lysinate",
+          "dosePerServing": "200mg Elemental",
+          "servings": 120,
+          "totalUnits": 240,
+          "priceUS": 18.80,
+          "priceCA": 25.65,
+          "urlUS": "https://www.iherb.com/pr/doctor-s-best-high-absorption-magnesium-100-mg-240-tablets/16567",
+          "urlCA": "https://ca.iherb.com/pr/doctor-s-best-high-absorption-magnesium-100-mg-240-tablets/16567"
+        },
+        {
+          "brand": "NOW Foods",
+          "title": "Magnesium Glycinate, 180 Tablets",
+          "form": "Tablet",
+          "subType": "Glycinate",
+          "dosePerServing": "200mg Elemental",
+          "servings": 90,
+          "totalUnits": 180,
+          "priceUS": 17.95,
+          "priceCA": 24.50,
+          "urlUS": "https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets/88819",
+          "urlCA": "https://ca.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets/88819"
+        }
+      ]
+    },
+    {
+      "slug": "creatine",
+      "name": "Creatine",
+      "category": "Aminos & Performance",
+      "unitLabel": "1g",
+      "description": "Ranked by lowest cost per 1 gram of creatine monohydrate or HCl.",
+      "products": [
+        {
+          "brand": "Nutricost",
+          "title": "Creatine Monohydrate, Micronized, Unflavored, 1 kg (2.2 lbs)",
+          "form": "Powder",
+          "subType": "Monohydrate",
+          "dosePerServing": "5g",
+          "servings": 200,
+          "totalUnits": 1000,
+          "priceUS": 24.95,
+          "priceCA": 34.10,
+          "urlUS": "https://www.iherb.com/pr/nutricost-creatine-monohydrate-micronized-unflavored-1-kg-2-2-lbs/115684",
+          "urlCA": "https://ca.iherb.com/pr/nutricost-creatine-monohydrate-micronized-unflavored-1-kg-2-2-lbs/115684"
+        },
+        {
+          "brand": "California Gold Nutrition",
+          "title": "SPORT, Creatine Monohydrate, Unflavored, 1 lb (454 g)",
+          "form": "Powder",
+          "subType": "Monohydrate",
+          "dosePerServing": "5g",
+          "servings": 90,
+          "totalUnits": 450,
+          "priceUS": 14.00,
+          "priceCA": 19.15,
+          "urlUS": "https://www.iherb.com/pr/california-gold-nutrition-sport-creatine-monohydrate-unflavored-1-lb-454-g/71026",
+          "urlCA": "https://ca.iherb.com/pr/california-gold-nutrition-sport-creatine-monohydrate-unflavored-1-lb-454-g/71026"
+        },
+        {
+          "brand": "NOW Foods",
+          "title": "Sports, Creatine Monohydrate Pure Powder, 2.2 lbs (1 kg)",
+          "form": "Powder",
+          "subType": "Monohydrate",
+          "dosePerServing": "5g",
+          "servings": 200,
+          "totalUnits": 1000,
+          "priceUS": 31.95,
+          "priceCA": 43.65,
+          "urlUS": "https://www.iherb.com/pr/now-foods-sports-creatine-monohydrate-pure-powder-2-2-lbs-1-kg/1175",
+          "urlCA": "https://ca.iherb.com/pr/now-foods-sports-creatine-monohydrate-pure-powder-2-2-lbs-1-kg/1175"
+        }
+      ]
+    },
+    {
+      "slug": "coq10",
+      "name": "CoQ10",
+      "category": "Fats & Coenzymes",
+      "unitLabel": "100mg",
+      "description": "Ranked by lowest cost per 100mg of Coenzyme Q10 (Ubiquinone / Ubiquinol).",
+      "products": [
+        {
+          "brand": "Lake Avenue Nutrition",
+          "title": "CoQ10, USP Grade, 100 mg, 120 Veggie Capsules",
+          "form": "Capsule",
+          "subType": "Ubiquinone",
+          "dosePerServing": "100mg",
+          "servings": 120,
+          "totalUnits": 120,
+          "priceUS": 13.00,
+          "priceCA": 17.75,
+          "urlUS": "https://www.iherb.com/pr/lake-avenue-nutrition-coq10-usp-grade-100-mg-120-veggie-capsules/96304",
+          "urlCA": "https://ca.iherb.com/pr/lake-avenue-nutrition-coq10-usp-grade-100-mg-120-veggie-capsules/96304"
+        },
+        {
+          "brand": "Doctor's Best",
+          "title": "High Absorption CoQ10 with BioPerine, 100 mg, 120 Softgels",
+          "form": "Softgel",
+          "subType": "Ubiquinone",
+          "dosePerServing": "100mg",
+          "servings": 120,
+          "totalUnits": 120,
+          "priceUS": 16.50,
+          "priceCA": 22.55,
+          "urlUS": "https://www.iherb.com/pr/doctor-s-best-high-absorption-coq10-with-bioperine-100-mg-120-softgels/10930",
+          "urlCA": "https://ca.iherb.com/pr/doctor-s-best-high-absorption-coq10-with-bioperine-100-mg-120-softgels/10930"
+        }
+      ]
+    },
+    {
+      "slug": "vitamin-c",
+      "name": "Vitamin C",
+      "category": "Vitamins",
+      "unitLabel": "100mg",
+      "description": "Ranked by lowest cost per 100mg of active Vitamin C (Ascorbic Acid / Sodium Ascorbate).",
+      "products": [
+        {
+          "brand": "NutriBiotic",
+          "title": "Immunity, Sodium Ascorbate, Crystalline Powder, 16 oz (454 g)",
+          "form": "Powder",
+          "subType": "Sodium Ascorbate",
+          "dosePerServing": "1,100mg",
+          "servings": 412,
+          "totalUnits": 4532,
+          "priceUS": 19.95,
+          "priceCA": 27.25,
+          "urlUS": "https://www.iherb.com/pr/nutribiotic-immunity-sodium-ascorbate-crystalline-powder-16-oz-454-g/10178",
+          "urlCA": "https://ca.iherb.com/pr/nutribiotic-immunity-sodium-ascorbate-crystalline-powder-16-oz-454-g/10178"
+        },
+        {
+          "brand": "California Gold Nutrition",
+          "title": "Gold C, USP Grade Vitamin C, 1,000 mg, 240 Veggie Capsules",
+          "form": "Capsule",
+          "subType": "Ascorbic Acid",
+          "dosePerServing": "1,000mg",
+          "servings": 240,
+          "totalUnits": 2400,
+          "priceUS": 14.00,
+          "priceCA": 19.15,
+          "urlUS": "https://www.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-240-veggie-capsules/61865",
+          "urlCA": "https://ca.iherb.com/pr/california-gold-nutrition-gold-c-usp-grade-vitamin-c-1-000-mg-240-veggie-capsules/61865"
+        }
+      ]
+    }
+  ]
+}

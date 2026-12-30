@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Methodology & Price Calculation — PureGramPrice">
+  <article style="background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 24px; max-width: 780px;">
+    <h1 style="margin-top: 0;">Price Calculation Methodology</h1>
+    <p>
+      Supplement bottles vary widely in capsule counts, scoop sizes, and active ingredient concentrations. PureGramPrice normalizes every product to its pure active ingredient weight or international units so you can compare true value per dose.
+    </p>
+    <h2>Formula</h2>
+    <p>
+      <code>Cost per Standard Unit = Total Product Price &divide; (Servings per Container &times; Active Ingredient per Serving)</code>
+    </p>
+    <h2>Standardization Rules</h2>
+    <ul>
+      <li><strong>Vitamin D (per 1,000 IU):</strong> Labels listing micrograms (mcg) are converted using <code>1 mcg = 40 IU</code>.</li>
+      <li><strong>Minerals (Elemental Weight):</strong> Ranked by elemental mineral mass (e.g., elemental magnesium), excluding chelate or salt compound weight.</li>
+      <li><strong>Omega-3 (per 100mg EPA + DHA):</strong> Ranked by combined active EPA + DHA fatty acid weight, excluding carrier fish oil weight.</li>
+    </ul>
+    <h2>Editorial Independence</h2>
+    <p>
+      Rankings are generated strictly by mathematical cost per active unit. Affiliate partnerships never alter sort order or product placement.
+    </p>
+  </article>
+</BaseLayout>
